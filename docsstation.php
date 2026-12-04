@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       DocsStation
+ * Plugin Name:       Docs Station
  * Plugin URI:        https://wordpress.org/plugins/docsstation/
  * Description:       Publish searchable documentation with categories, responsive reading pages, navigation, and a personal learning dashboard.
  * Version:           1.5.0
